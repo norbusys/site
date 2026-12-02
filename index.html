@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Norbu Systems — Applied Optics &amp; Computational Sensing</title>
+  <meta name="description" content="Norbu Systems is an independent UK engineering company developing optical systems, photonic instrumentation, and computational imaging software." />
+  <style>
+    :root {
+      --bg: #090c11;
+      --surface: #10151e;
+      --border: #1e2736;
+      --text: #e8edf5;
+      --muted: #8f9bb0;
+      --accent: #4da3ff;
+      --accent-soft: rgba(77, 163, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .brand svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 88px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(77, 163, 255, 0.25);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      max-width: 740px;
+      margin-bottom: 20px;
+    }
+
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 32px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      background: var(--text);
+      color: var(--bg);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .cta:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 28px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 540px;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <!-- Minimal optical aperture / wavefront mark -->
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" stroke="#4da3ff" stroke-opacity="0.55" stroke-width="1.4" />
+          <circle cx="12" cy="12" r="5" stroke="#e8edf5" stroke-opacity="0.8" stroke-width="1.3" />
+          <circle cx="12" cy="12" r="1.6" fill="#4da3ff" />
+        </svg>
+        <span>Norbu Systems</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#work">Capabilities</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="hero">
+        <div class="tag">United Kingdom &middot; Applied Optics &amp; Photonics</div>
+        <h1>Optical systems and computational imaging engineering.</h1>
+        <p class="lead">
+          Norbu Systems is an independent UK R&amp;D studio developing electro-optic instrumentation, wavefront-control architectures, and real-time computational reconstruction software.
+        </p>
+        <a class="cta" href="mailto:info@norbusystems.com">Contact us</a>
+      </div>
+
+      <section id="work">
+        <h2>Capabilities</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Optical Instrumentation</h3>
+            <p>
+              Design, modelling, and prototyping of compact electro-optic hardware, coherent optical benches, and spatial light modulation systems across visible and infrared bands.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Computational Imaging</h3>
+            <p>
+              Physics-based inverse modelling, phase recovery, and statistical sensing techniques designed to extract high-resolution information through non-ideal optical paths.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Real-Time Signal Processing</h3>
+            <p>
+              Deterministic, low-latency acquisition, synchronisation, and numerical reconstruction pipelines engineered for embedded and multi-sensor hardware deployments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="border-bottom: none;">
+        <h2>Enquiries</h2>
+        <div class="contact-box">
+          <div>
+            <h3 style="margin-bottom: 6px; font-size: 1.05rem;">Research &amp; Engineering Enquiries</h3>
+            <p>
+              For academic collaborations, industrial R&amp;D partnerships, or general enquiries, please contact us by email.
+            </p>
+          </div>
+          <a class="cta" href="mailto:info@norbusystems.com">info@norbusystems.com</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Norbu Systems Ltd. Registered in England and Wales.</div>
+      <div>Company No. 11580886 &middot; United Kingdom</div>
+    </div>
+  </footer>
+</body>
+</html>
